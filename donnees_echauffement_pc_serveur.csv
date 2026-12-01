@@ -1,0 +1,32 @@
+﻿Composant,Plateforme,Modele_Reference,Regime,Puissance_W,Resistance_Thermique_Passive_C_par_W,Temperature_Sans_Refroidissement_C,Source_URL
+Processeur (CPU),Ordinateur portable,Intel Core i7 mobile,Repos,5,1.2,31.0,https://servermall.com/blog/server-cpu-vs-desktop-cpu-full-breakdown-xeon-vs-core-epyc-vs-ryzen/
+Processeur (CPU),Ordinateur portable,Intel Core i7 mobile,Charge,45,1.2,79.0,https://servermall.com/blog/server-cpu-vs-desktop-cpu-full-breakdown-xeon-vs-core-epyc-vs-ryzen/
+Processeur (CPU),Ordinateur portable,Intel Core i7 mobile,Turbo,115,1.2,163.0,https://servermall.com/blog/server-cpu-vs-desktop-cpu-full-breakdown-xeon-vs-core-epyc-vs-ryzen/
+Processeur (CPU),Serveur,AMD EPYC / Intel Xeon,Repos,50,0.9,70.0,https://www.megware.com/en/cpu-benchmarks-intel-xeon-vs-amd/
+Processeur (CPU),Serveur,AMD EPYC / Intel Xeon,Charge,200,0.9,205.0,https://www.megware.com/en/cpu-benchmarks-intel-xeon-vs-amd/
+Processeur (CPU),Serveur,AMD EPYC / Intel Xeon,TDP max,400,0.9,385.0,https://www.megware.com/en/cpu-benchmarks-intel-xeon-vs-amd/
+Carte graphique (GPU),Ordinateur portable,NVIDIA RTX 4070 Laptop,Repos,10,1.1,36.0,https://laptopmedia.com/analysis/comparing-all-rtx-4070s-whats-the-real-difference-between-65w-105w-120w-and-140w-tgp-and-should-you-invest-more-money/
+Carte graphique (GPU),Ordinateur portable,NVIDIA RTX 4070 Laptop,Jeu,90,1.1,124.0,https://laptopmedia.com/analysis/comparing-all-rtx-4070s-whats-the-real-difference-between-65w-105w-120w-and-140w-tgp-and-should-you-invest-more-money/
+Carte graphique (GPU),Ordinateur portable,NVIDIA RTX 4070 Laptop,Pic TGP,140,1.1,179.0,https://laptopmedia.com/analysis/comparing-all-rtx-4070s-whats-the-real-difference-between-65w-105w-120w-and-140w-tgp-and-should-you-invest-more-money/
+Carte graphique (GPU),Serveur,NVIDIA H100 (SXM / PCIe),Repos,100,0.7,95.0,https://www.trgdatacenters.com/resource/nvidia-h100-power-consumption/
+Carte graphique (GPU),Serveur,NVIDIA H100 (SXM / PCIe),PCIe/Charge,400,0.7,305.0,https://www.trgdatacenters.com/resource/nvidia-h100-power-consumption/
+Carte graphique (GPU),Serveur,NVIDIA H100 (SXM / PCIe),Pic SXM,700,0.7,515.0,https://www.trgdatacenters.com/resource/nvidia-h100-power-consumption/
+Mémoire vive (RAM),Ordinateur portable,2 x DDR5 SO-DIMM,Repos,2,6.5,38.0,https://www.icdirectory.com/a/blog/what-is-the-power-consumption-of-sodimm.html
+Mémoire vive (RAM),Ordinateur portable,2 x DDR5 SO-DIMM,Usage,4,6.5,51.0,https://www.icdirectory.com/a/blog/what-is-the-power-consumption-of-sodimm.html
+Mémoire vive (RAM),Ordinateur portable,2 x DDR5 SO-DIMM,Max,6,6.5,64.0,https://www.icdirectory.com/a/blog/what-is-the-power-consumption-of-sodimm.html
+Mémoire vive (RAM),Serveur,12 x DDR5 ECC RDIMM,Repos,48,0.75,61.0,https://forums.servethehome.com/index.php?threads/ddr5-ecc-rdimm-temps-especially-in-a-workstation-chassis.43321/
+Mémoire vive (RAM),Serveur,12 x DDR5 ECC RDIMM,Charge,96,0.75,97.0,https://forums.servethehome.com/index.php?threads/ddr5-ecc-rdimm-temps-especially-in-a-workstation-chassis.43321/
+Mémoire vive (RAM),Serveur,12 x DDR5 ECC RDIMM,Max,150,0.75,137.5,https://forums.servethehome.com/index.php?threads/ddr5-ecc-rdimm-temps-especially-in-a-workstation-chassis.43321/
+Disque dur / Stockage,Ordinateur portable,SSD M.2 NVMe,Veille,0.05,7.5,25.4,https://www.servermania.com/kb/articles/u2-vs-m2-ssd
+Disque dur / Stockage,Ordinateur portable,SSD M.2 NVMe,Lect.,4,7.5,55.0,https://www.servermania.com/kb/articles/u2-vs-m2-ssd
+Disque dur / Stockage,Ordinateur portable,SSD M.2 NVMe,Écrit.,8,7.5,85.0,https://www.servermania.com/kb/articles/u2-vs-m2-ssd
+Disque dur / Stockage,Serveur,SSD U.2 NVMe Entreprise,Repos,5,3.2,41.0,https://forums.servethehome.com/index.php?threads/why-do-u2-drives-use-so-much-power-compared-to-m2.41988/
+Disque dur / Stockage,Serveur,SSD U.2 NVMe Entreprise,Charge,14,3.2,69.8,https://forums.servethehome.com/index.php?threads/why-do-u2-drives-use-so-much-power-compared-to-m2.41988/
+Disque dur / Stockage,Serveur,SSD U.2 NVMe Entreprise,Pic 25W,25,3.2,105.0,https://forums.servethehome.com/index.php?threads/why-do-u2-drives-use-so-much-power-compared-to-m2.41988/
+"Autres composants (PSU, VRM)",Ordinateur portable,VRM DC-DC (η=75-85%),Repos,5,2.2,36.0,https://www.hp.com/gb-en/shop/tech-insights/vrm
+"Autres composants (PSU, VRM)",Ordinateur portable,VRM DC-DC (η=75-85%),Charge,20,2.2,69.0,https://www.hp.com/gb-en/shop/tech-insights/vrm
+"Autres composants (PSU, VRM)",Ordinateur portable,VRM DC-DC (η=75-85%),Max,40,2.2,113.0,https://www.hp.com/gb-en/shop/tech-insights/vrm
+"Autres composants (PSU, VRM)",Serveur,PSU 80 PLUS (η=90-96%),Repos,30,0.95,53.5,https://eureka.patsnap.com/resources/blog/articles/server-psu-power-density-vs-thermal-reliability/
+"Autres composants (PSU, VRM)",Serveur,PSU 80 PLUS (η=90-96%),1000W,64,0.95,85.8,https://eureka.patsnap.com/resources/blog/articles/server-psu-power-density-vs-thermal-reliability/
+"Autres composants (PSU, VRM)",Serveur,PSU 80 PLUS (η=90-96%),Max,150,0.95,167.5,https://eureka.patsnap.com/resources/blog/articles/server-psu-power-density-vs-thermal-reliability/
+SOURCES_REFERENCES,Toutes plateformes,Liens complets des sources utilisees,-,-,-,-,CPU (Ordinateur portable): https://servermall.com/blog/server-cpu-vs-desktop-cpu-full-breakdown-xeon-vs-core-epyc-vs-ryzen/ | CPU (Serveur - AMD EPYC / Xeon): https://www.megware.com/en/cpu-benchmarks-intel-xeon-vs-amd/ | GPU (Ordinateur portable - RTX 4070 Laptop): https://laptopmedia.com/analysis/comparing-all-rtx-4070s-whats-the-real-difference-between-65w-105w-120w-and-140w-tgp-and-should-you-invest-more-money/ | GPU (Serveur - NVIDIA H100 SXM / PCIe): https://www.trgdatacenters.com/resource/nvidia-h100-power-consumption/ | GPU (Serveur - NVIDIA H100 Datasheet): https://www.nvidia.com/content/dam/en-zz/Solutions/Data-Center/h100/PB-11773-001_v01.pdf | RAM (Ordinateur portable - DDR5 SO-DIMM): https://www.icdirectory.com/a/blog/what-is-the-power-consumption-of-sodimm.html | RAM (Serveur - DDR5 ECC RDIMM): https://forums.servethehome.com/index.php?threads/ddr5-ecc-rdimm-temps-especially-in-a-workstation-chassis.43321/ | Stockage (M.2 NVMe vs U.2 NVMe): https://www.servermania.com/kb/articles/u2-vs-m2-ssd | Stockage (U.2 NVMe Serveur): https://forums.servethehome.com/index.php?threads/why-do-u2-drives-use-so-much-power-compared-to-m2.41988/ | VRM (Ordinateur portable): https://www.hp.com/gb-en/shop/tech-insights/vrm | PSU (Serveur 80 PLUS): https://eureka.patsnap.com/resources/blog/articles/server-psu-power-density-vs-thermal-reliability/
